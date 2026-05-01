@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 80px;
+}
+
+.logo {
+    width: 100px;
+}
+
+.links a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #263238;
+}
+
+.links button {
+    background: #28CB8B;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    background: #f5f7fa;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero span {
+    color: #28CB8B;
+}
+
+.hero p {
+    color: gray;
+}
+
+.hero button {
+    background: #28CB8B;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+.hero-img {
+    width: 400px;
+}
+
+/* CLIENTS */
+.clients {
+    text-align: center;
+    padding: 60px;
+}
+
+.logos img {
+    width: 70px;
+    margin: 20px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px;
+}
+
+.card {
+    width: 250px;
+    padding: 30px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+}
+
+/* SECTION */
+.section {
+    display: flex;
+    align-items: center;
+    padding: 80px;
+    gap: 40px;
+}
+
+.section img {
+    width: 300px;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px;
+    background: #f5f7fa;
+}
+
+/* BLOG */
+.blog {
+    text-align: center;
+    padding: 60px;
+}
+
+.blog-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.blog-card img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+    background: #263238;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
